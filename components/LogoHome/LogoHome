@@ -1,0 +1,34 @@
+import React from 'react';
+import { View, Text, Image } from 'react-native';
+
+import { styles } from './LogoHomeStyle';
+
+/* Estou no BatLogo, então ../ ../ ../ é necessário para voltar ao diretório raiz
+ e depois acessar assets */
+import batLogo from '../../../assets/bat_sinal.jpeg';
+
+export function BatLogo() {
+  return (
+    <>
+
+      <Text style={styles.title}>BAT PASS GENERATOR</Text>
+
+      <Image
+        source=
+        {
+          batLogo
+        } 
+        style=
+        {
+          { 
+            width: 300,
+            height: 200,
+            resizeMode: 'contain' 
+          }
+        } 
+
+      />
+
+    </>
+  );
+}

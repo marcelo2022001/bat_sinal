@@ -1,0 +1,38 @@
+import { requireNativeComponent } from "react-native";
+import { StyleSheet } from "react-native";
+
+export const styles = StyleSheet.create({
+
+    buttonGenerate:{
+        alignItems:'center',
+        width:'100%',
+        justifyContent:'center',
+        paddingVertical: 12,
+        paddingHorizontal:32,
+        borderRadius:4,
+        elevation:3,
+        backgroundColor: 'black',
+        marginTop: 10,
+        marginBottom: 10
+    },
+     buttonCopy:{
+        alignItems:'center',
+        width:'100%',
+        justifyContent:'center',
+        paddingVertical: 12,
+        paddingHorizontal:32,
+        borderRadius:4,
+        elevation:3,
+        backgroundColor: 'gray',
+        marginTop: 10,
+        marginBottom: 10
+    },
+
+    Text: {
+        fontSize: 16,
+        lineHeight: 21,
+        fontWeight: 'bold',
+        letterSpacing: 0.25,
+        color: '#E5BF3C'
+    }
+})
